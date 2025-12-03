@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NTUST Volleyball</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-layer">
+            <div id="score-board">
+                <div class="score" id="player-score">0</div>
+                <div class="score-divider">:</div>
+                <div class="score" id="ai-score">0</div>
+            </div>
+            <div id="start-screen" class="overlay">
+                <h1>NTUST Volleyball</h1>
+                <p>Press <span class="key">SPACE</span> to Start</p>
+                <p class="controls">Controls: <span class="key">←</span> <span class="key">↑</span> <span class="key">→</span></p>
+            </div>
+            <div id="game-over-screen" class="overlay hidden">
+                <h1 id="winner-text">Player Wins!</h1>
+                <p>Press <span class="key">SPACE</span> to Restart</p>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
